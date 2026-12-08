@@ -115,7 +115,7 @@ If the API ever changes, only the data layer needs to change. The UI and models 
 ### Run
 
 ```bash
-git clone https://github.com/<your-username>/aniverse.git
+git clone https://github.com/amna-shaikh/aniverse.git
 cd aniverse
 flutter pub get
 flutter run
